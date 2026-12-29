@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Courtyard portfolio template. Copyright (c) 2026 Daniel Obeng, danielobeng.dev. MIT licence. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- Change these four lines. Search engines and shared links read them, and they can't read content.js. -->
+<title>Efua Linden, rooms and small hotels</title>
+<meta name="description" content="Rooms and small hotels by Efua Linden. Stand in the courtyard, pick a door and come in.">
+<meta property="og:title" content="Efua Linden, rooms and small hotels">
+<meta property="og:description" content="Stand in the courtyard, pick a door and come in.">
+
+<!-- For a picture on shared links, put your site's full address here and remove the arrows around the line. -->
+<!-- <meta property="og:image" content="https://yoursite.com/images/preview.jpg"> -->
+
+<meta name="theme-color" content="#7F9DB0">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"><button id="home"></button><nav aria-label="Main"><button id="to-all">All the work</button><button id="to-about">About</button></nav></header>
+<main>
+<section id="yard" aria-label="The courtyard">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="foot-of-yard"><div id="say"></div><div id="rack"><button id="back" aria-label="Turn left"></button><nav id="keys" aria-label="Doors"></nav><button id="next" aria-label="Turn right"></button></div></div>
+</section>
+<section id="all"></section>
+</main>
+<footer id="foot"></footer>
+<article id="room" tabindex="-1" hidden></article>
+<p id="says" class="unseen" role="status"></p>
+<noscript><p class="help">This page needs JavaScript. Turn it on in your browser's settings, then reload the page.</p></noscript>
+
+<script src="content.js"></script>
+<script src="lib/three.js"></script>
+<script src="yard.js"></script>
+<script src="visit.js"></script>
+</body>
+</html>
