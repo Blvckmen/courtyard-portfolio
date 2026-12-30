@@ -45,7 +45,7 @@ window.makeSound = ({ time, context }) => {
   return {
     get on() { return on; }, async toggle() { wake(); on = !on; if (on) { try { await A.resume(); } catch { /* the browser wants another tap */ } } out.gain.cancelScheduledValues(A.currentTime); out.gain.setTargetAtTime(on && !hush ? LOUD : 0, A.currentTime, on ? .25 : .12); scene(); if (!on) setTimeout(() => { if (!on) A.suspend(); }, 900); },
     quiet(v) { hush = v; if (A) out.gain.setTargetAtTime(on && !hush ? LOUD : 0, A.currentTime, .2); }, room(k) { kind = k; if (on) scene(); }, time() { if (on) scene(); },
-    door: may(t => { creak(t); walk(t + .5, 4, .42); }), through: may(t => { puff(t + .1, 1.6, .05, 'bandpass', 260, .6, { attack: .8, end: 900, echo: .8 }); walk(t + .25, 4, .5); }), tap: may(t => puff(t, .02, .03, 'bandpass', 2600, 4, { attack: .001 })), thing: may((t, k, it, n) => { if (k) DO[FOR[k]?.(it, n)]?.(t); }),
+    door: may(t => { creak(t); walk(t + .5, 4, .42); }), through: may(t => { puff(t + .1, 1.6, .05, 'bandpass', 260, .6, { attack: .8, end: 900, echo: .8 }); walk(t + .25, 4, .5); }), fly: may(t => { puff(t, 3.2, .10, 'bandpass', 210, .5, { attack: 1.3, end: 620 }); puff(t + .3, 2.8, .035, 'bandpass', 1500, .6, { attack: 1.4, end: 900 }); }), tap: may(t => puff(t, .02, .03, 'bandpass', 2600, 4, { attack: .001 })), thing: may((t, k, it, n) => { if (k) DO[FOR[k]?.(it, n)]?.(t); }),
     /* For testing: draw any of these into a file */
     test: { wake, place, DO, creak, walk, bird, cricket, owl, now: () => A.currentTime, set(v) { on = v; } }
   };

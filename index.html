@@ -19,12 +19,16 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header id="top"><button id="home"></button><nav aria-label="Main"><button id="to-list" hidden></button><button id="to-time" class="only-3d"></button><button id="to-sound" class="only-3d" hidden></button><button id="to-all">Everything<span> on one page</span></button></nav></header>
+<header id="top"><button id="home"></button><nav aria-label="Main"><button id="to-list" hidden></button><button id="to-map" class="only-3d"></button><button id="to-time" class="only-3d"></button><button id="to-sound" class="only-3d" hidden></button><button id="to-all">Everything<span> on one page</span></button></nav></header>
 <main>
 <section id="yard" aria-label="The courtyard">
   <canvas id="scene" aria-hidden="true"></canvas>
   <div id="foot-of-yard"><div id="say"></div><div id="rack"><button id="back" aria-label="Turn left"></button><nav id="keys" aria-label="Doors"></nav><button id="next" aria-label="Turn right"></button></div></div>
   <div id="in-room" hidden><button id="leave" class="button"></button><div id="plate"></div><nav id="things" aria-label="Things in this room"></nav></div>
+  <nav id="pins" aria-label="Doors, seen from above" hidden></nav>
+  <div id="from-above" hidden><p>Choose a door, or drag to look round.</p><button id="land" class="button strong">Back down</button></div>
+  <button id="skip" class="button" hidden>Skip</button>
+  <p id="wait" aria-hidden="true"></p>
   <aside id="card" tabindex="-1" hidden></aside>
 </section>
 <section id="all"></section>
@@ -38,6 +42,7 @@
 <script src="content.js"></script>
 <script src="lib/three.js"></script>
 <script src="rooms.js"></script>
+<script src="sky.js"></script>
 <script src="yard.js"></script>
 <script src="sound.js"></script>
 <script src="visit.js"></script>

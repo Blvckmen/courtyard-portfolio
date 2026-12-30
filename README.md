@@ -2,7 +2,11 @@
 
 A free portfolio for designers, photographers, developers, illustrators and small studios. It's set in a sunlit clay courtyard with eight doors, and behind each one is a real room: your work in frames, your prices on shelves, your films on a big screen. Visitors walk in, look round and open things.
 
+![A clay village from the air, with the designer's name painted on the ground](images/preview-air.jpg)
+
 ![Come in, painted in white on a clay wall under a tree](images/preview.jpg)
+
+![The courtyard from above, with a label over each of the eight roofs](images/preview-map.jpg)
 
 ![A round clay hut with its doors open on to a bright gallery](images/preview-door.jpg)
 
@@ -14,6 +18,8 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 
 ![A green library with books facing outwards on the shelves](images/preview-library.jpg)
 
+- **An arrival.** The first time someone visits, they fly in over the village, across your name painted on the ground, over the roofs and down into the courtyard. It takes under ten seconds, and anyone can skip it.
+- **The view from above.** One button lifts you over the roofs, where every door has a label. Drag to turn, and choose one to land in front of it.
 - **Rooms, not pages.** Walk through a door and you're inside. Drag to look round. Turn back and you'll see the courtyard through the doorway.
 - **Walk into a picture.** Any project can have a room of its own behind its picture: more photos, the story, the numbers, what the client said, and a before and after you can slide between.
 - **Morning, day, evening and night.** The courtyard follows your visitor's clock, from low morning sun to lanterns and stars. They can change it too.
@@ -51,6 +57,7 @@ The people and businesses in the examples are made up. The photographs are real,
 | --- | --- |
 | Change the colour of lamps, chairs and prices | Change `accent` |
 | Always show the same time of day | Change `time` to `"morning"`, `"day"`, `"evening"` or `"night"` |
+| Start in the courtyard, without the flight | Change `flyIn` to `false` |
 | Remove sound | Change `sound` to `false` |
 | Paint a room | Add `colour: "#C9D6CF",` under its name |
 | Move a room to another door | Move its whole block up or down |
@@ -147,7 +154,7 @@ It has space for 4 pictures, 3 notes, 3 numbers, one before and after, and one q
 
 The post room is different: it has `email`, `phone`, `hours`, `address`, `map`, `photo` and `links`. The letter opens in the visitor's own email app, so there's no server to set up.
 
-You can send people straight to a room or a thing: `yoursite.com/#hire-me`, or `yoursite.com/#hire-me/name-and-mark`. A project's own room works too: `yoursite.com/#the-work/loose-leaves/inside`. To show a time of day, add it before the `#`: `yoursite.com/?time=night`.
+You can send people straight to a room or a thing: `yoursite.com/#hire-me`, or `yoursite.com/#hire-me/name-and-mark`. A project's own room works too: `yoursite.com/#the-work/loose-leaves/inside`. To show a time of day, add it before the `#`: `yoursite.com/?time=night`. To always show the flight, use `yoursite.com/?intro`.
 
 ## See it on your computer
 
@@ -171,9 +178,10 @@ On GitHub, open **Settings**, then **Pages**, choose the `main` branch and save.
 | `examples/` | A blank starter, and seven other people's versions |
 | `photos/` | Your photos |
 | `rooms/` | The eight rooms, and the one behind the pictures: their shapes, and how light falls in them |
-| `yard/` | The courtyard, the same way |
+| `yard/` | The courtyard, the village and the land, the same way |
 | `rooms.js` | Everything inside the rooms |
 | `yard.js` | The sun, moon, lanterns, shadows, leaves, doors and turning |
+| `sky.js` | The village from the air, and how the camera flies |
 | `sound.js` | Everything you can hear |
 | `visit.js` | Words, keys, the list, the letter and the page of everything |
 | `check.js` | Finds mistakes in `content.js` while you're editing |

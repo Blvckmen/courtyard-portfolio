@@ -21,6 +21,7 @@ window.PORTFOLIO = {
   accent: "#A8432A",                                   // Your colour: lampshades, chairs, rugs and prices
   firstNumber: 101,                                    // The number on the first door
   time: "auto",                                        // "auto" follows your visitor's clock. Or: "morning", "day", "evening", "night"
+  flyIn: true,                                         // The flight over the village when someone first arrives. false starts in the courtyard
   sound: true,                                         // Shows a sound button. It's silent until someone presses it. false removes it
 
   // ===== 2. YOUR ROOMS ===========================================================================
