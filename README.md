@@ -10,6 +10,8 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 
 ![A round clay hut with its doors open on to a bright gallery](images/preview-door.jpg)
 
+![The courtyard in the evening, with a pool that reflects the wall](images/preview-evening.jpg)
+
 ![The courtyard at night, lit by lanterns](images/preview-night.jpg)
 
 ![A tall white room behind a project's picture, with more pictures, notes and numbers on the walls](images/preview-project.jpg)
@@ -20,6 +22,7 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 
 - **An arrival.** The first time someone visits, they fly in over the village, across your name painted on the ground, over the roofs and down into the courtyard. It takes under ten seconds, and anyone can skip it.
 - **The view from above.** One button lifts you over the roofs, where every door has a label. Drag to turn, and choose one to land in front of it.
+- **Light you can see.** Sunbeams come down through the leaves and in at the windows, dust drifts in them, and a pool reflects whatever is behind it. Each time of day has its own colours, like a film. After dark there are fireflies.
 - **Rooms, not pages.** Walk through a door and you're inside. Drag to look round. Turn back and you'll see the courtyard through the doorway.
 - **Walk into a picture.** Any project can have a room of its own behind its picture: more photos, the story, the numbers, what the client said, and a before and after you can slide between.
 - **Morning, day, evening and night.** The courtyard follows your visitor's clock, from low morning sun to lanterns and stars. They can change it too.
@@ -58,6 +61,7 @@ The people and businesses in the examples are made up. The photographs are real,
 | Change the colour of lamps, chairs and prices | Change `accent` |
 | Always show the same time of day | Change `time` to `"morning"`, `"day"`, `"evening"` or `"night"` |
 | Start in the courtyard, without the flight | Change `flyIn` to `false` |
+| Make it plainer and quicker, for older phones | Change `film` to `false`. Slow devices also get a lighter picture by themselves |
 | Remove sound | Change `sound` to `false` |
 | Paint a room | Add `colour: "#C9D6CF",` under its name |
 | Move a room to another door | Move its whole block up or down |
@@ -182,6 +186,7 @@ On GitHub, open **Settings**, then **Pages**, choose the `main` branch and save.
 | `rooms.js` | Everything inside the rooms |
 | `yard.js` | The sun, moon, lanterns, shadows, leaves, doors and turning |
 | `sky.js` | The village from the air, and how the camera flies |
+| `film.js` | Sunbeams, dust, the pool and the film colours |
 | `sound.js` | Everything you can hear |
 | `visit.js` | Words, keys, the list, the letter and the page of everything |
 | `check.js` | Finds mistakes in `content.js` while you're editing |

@@ -22,6 +22,7 @@ window.PORTFOLIO = {
   firstNumber: 101,                                    // The number on the first door
   time: "auto",                                        // "auto" follows your visitor's clock. Or: "morning", "day", "evening", "night"
   flyIn: true,                                         // The flight over the village when someone first arrives. false starts in the courtyard
+  film: true,                                          // Sunbeams, dust, reflections and film colours. false is plainer and quicker, for older phones
   sound: true,                                         // Shows a sound button. It's silent until someone presses it. false removes it
 
   // ===== 2. YOUR ROOMS ===========================================================================
