@@ -20,6 +20,8 @@ window.PORTFOLIO = {
   intro: "Turn round. There’s a room behind every door.",
   accent: "#A8432A",                                   // Your colour: lampshades, chairs, rugs and prices
   firstNumber: 101,                                    // The number on the first door
+  time: "auto",                                        // "auto" follows your visitor's clock. Or: "morning", "day", "evening", "night"
+  sound: true,                                         // Shows a sound button. It's silent until someone presses it. false removes it
 
   // ===== 2. YOUR ROOMS ===========================================================================
   //
@@ -65,6 +67,8 @@ window.PORTFOLIO = {
     },
 
     // ----- Your projects: 8 frames. Put your best one first, because it hangs opposite the door -------
+    //       A project can have a room of its own, behind its picture. Add  room: { }  as in the first one.
+    //       Everything in it is optional: up to 4 pictures, 3 notes, 3 numbers, a before and after, and a quote.
     {
       kind: "gallery",
       name: "The work",
@@ -81,6 +85,23 @@ window.PORTFOLIO = {
           more: [["My part", "Name, covers, website"], ["Took", "Four months"], ["Year", "2026"]],
           link: "https://example.com",
           linkText: "See the books",
+          room: {
+            line: "How forty books became one family.",
+            colour: "#F1EDE4",
+            pictures: [
+              { file: "photos/book.jpg", title: "A page that wants to be a cover", text: ["We looked for one sentence in each book that made you want the next. That page became the cover."] },
+              { file: "photos/cards.jpg", title: "Forty titles, one drawer", text: ["Every book gets a card. The card is the brief, the archive and, twice so far, the cover."] },
+              { file: "photos/pages.jpg", title: "The wall", text: ["Four hundred pages, pinned up for a month. People kept stopping to read."] },
+              { file: "photos/pen.jpg", title: "The name", text: ["Written forty times, on the back of proofs. Number thirty-one won."] },
+            ],
+            notes: [
+              { title: "The problem", sub: "Forty books, forty strangers.", text: ["Each cover had been made by whoever was free. In a shop, nobody could tell they came from the same place."] },
+              { title: "The idea", sub: "The book is its own cover.", text: ["No illustrations. One real page, one name, one colour taken from the paper."] },
+              { title: "The result", sub: "People collect them.", text: ["Shops started shelving them together. That was the whole plan."] },
+            ],
+            numbers: [["40", "covers a year"], ["1", "typeface"], ["3×", "more shop orders"]],
+            quote: ["She read four of our books before she drew anything.", "Femi Drake, Loose Leaves"],
+          },
         },
         {
           title: "Eleven flowers",
@@ -95,6 +116,23 @@ window.PORTFOLIO = {
           photos: ["photos/table.jpg"],
           text: ["They sent forty colours. I asked for one tin and a room with a window."],
           more: [["My part", "Photographs, art direction"], ["Year", "2025"]],
+          room: {
+            line: "One tin, one wall, one morning.",
+            colour: "#DDE6EA",
+            before: "photos/table-before.jpg",
+            after: "photos/table.jpg",
+            compareText: ["Same table, same light, nine hours apart. Slide the line to paint the wall."],
+            pictures: [
+              { file: "photos/table.jpg", title: "The picture they used", text: ["It ran on the tin, the van and one very large billboard."] },
+              { file: "photos/cubes.jpg", title: "Where the blue came from", text: ["A wall I’d walked past for years. I took the paint company there on a bus."] },
+            ],
+            notes: [
+              { title: "The problem", sub: "Paint is hard to photograph.", text: ["Forty colours in forty identical rooms look like forty identical rooms."] },
+              { title: "The idea", sub: "Show less.", text: ["One colour, one table and the time it takes to dry."] },
+              { title: "The result", sub: "They sold out of it.", text: ["And then rang to ask what we were painting next."] },
+            ],
+            numbers: [["1", "tin"], ["9", "hours"], ["2", "coats"]],
+          },
         },
         {
           title: "Third door on the left",
@@ -116,6 +154,23 @@ window.PORTFOLIO = {
           photos: ["photos/pancakes.jpg"],
           text: ["Six dishes, one page, no descriptions longer than a breath. Shot between nine and ten, when the light comes in."],
           more: [["My part", "Menu, photographs"], ["Year", "2023"]],
+          room: {
+            line: "Everything we ate, in the order we ate it.",
+            colour: "#F3E3D3",
+            pictures: [
+              { file: "photos/pancakes.jpg", title: "Nine o’clock", text: ["The first plate out. We took this one before anyone was properly awake."] },
+              { file: "photos/berries.jpg", title: "Half past", text: ["From the market across the road. Two boxes for the kitchen, one for the photographer."] },
+              { file: "photos/pudding.jpg", title: "Ten", text: ["The light had moved, so we moved the table."] },
+              { file: "photos/beans.jpg", title: "Coffee", text: ["Hal, sorting by hand. He does this every Saturday and says it’s the best part."] },
+            ],
+            notes: [
+              { title: "The problem", sub: "A menu with fifty-one things on it.", text: ["The kitchen was good at six of them."] },
+              { title: "The idea", sub: "Print the six.", text: ["One sheet of paper, one side. If it isn’t on the page, you can ask."] },
+              { title: "The result", sub: "Shorter queue, better eggs.", text: ["People choose in half the time, and nothing waits under a lamp."] },
+            ],
+            numbers: [["6", "dishes"], ["1", "sheet of paper"], ["11", "minutes of good light"]],
+            quote: ["People photograph the menu. It’s one sheet of paper.", "Hal Okoro, Slow Sunday"],
+          },
         },
         {
           title: "A seat in the window",

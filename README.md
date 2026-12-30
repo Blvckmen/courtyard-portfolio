@@ -6,11 +6,18 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 
 ![A round clay hut with its doors open on to a bright gallery](images/preview-door.jpg)
 
+![The courtyard at night, lit by lanterns](images/preview-night.jpg)
+
+![A tall white room behind a project's picture, with more pictures, notes and numbers on the walls](images/preview-project.jpg)
+
 ![A room called Hire me: nine things on wooden shelves, each with a price](images/preview-shop.jpg)
 
 ![A green library with books facing outwards on the shelves](images/preview-library.jpg)
 
 - **Rooms, not pages.** Walk through a door and you're inside. Drag to look round. Turn back and you'll see the courtyard through the doorway.
+- **Walk into a picture.** Any project can have a room of its own behind its picture: more photos, the story, the numbers, what the client said, and a before and after you can slide between.
+- **Morning, day, evening and night.** The courtyard follows your visitor's clock, from low morning sun to lanterns and stars. They can change it too.
+- **Sound, if they want it.** Leaves, birds, footsteps, a creaking door, rain on the library roof. It's silent until someone presses the button, and made in the browser, so there are no sound files.
 - **Things to open.** Drawers slide out, books come off the shelf, the cinema lights go down, and the clock in the last room tells the right time.
 - **It gets you hired.** Visitors put services or prints on a list, which becomes a letter to you.
 - **One file to edit.** Everything is in `content.js`, in plain words with notes beside them. You don't need to know any 3D.
@@ -43,6 +50,8 @@ The people and businesses in the examples are made up. The photographs are real,
 | To | Do this in `content.js` |
 | --- | --- |
 | Change the colour of lamps, chairs and prices | Change `accent` |
+| Always show the same time of day | Change `time` to `"morning"`, `"day"`, `"evening"` or `"night"` |
+| Remove sound | Change `sound` to `false` |
 | Paint a room | Add `colour: "#C9D6CF",` under its name |
 | Move a room to another door | Move its whole block up or down |
 | Close a room | Delete its block, from `{` to `},` |
@@ -107,9 +116,38 @@ It works for other businesses too. There are examples for a restaurant, a builde
 | `link`, `linkText` | A button |
 | `video` | For the cinema: `"videos/film.mp4"`. It plays silently on the big screen, and the card beside it has a player with sound |
 
+### A room behind a picture
+
+Add `room` to any project in the gallery, the first room or the table. Leave out what you don't need.
+
+```js
+{
+  title: "Mill Lane",
+  photos: ["photos/mill.jpg"],
+  room: {
+    line: "How a wet garage became a bakery.",
+    colour: "#F1EDE4",
+    pictures: [
+      { file: "photos/one.jpg", title: "Day one", text: ["A few words about it."] },
+      "photos/two.jpg",
+    ],
+    notes: [
+      { title: "The problem", sub: "One line for the wall.", text: ["More, for the card."] },
+    ],
+    numbers: [["9", "weeks"], ["2", "ovens"]],
+    before: "photos/before.jpg",
+    after: "photos/after.jpg",
+    compareText: ["Slide the line."],
+    quote: ["What they said about it.", "Who said it"],
+  },
+},
+```
+
+It has space for 4 pictures, 3 notes, 3 numbers, one before and after, and one quote. A before and after works best when both photos are taken from the same place.
+
 The post room is different: it has `email`, `phone`, `hours`, `address`, `map`, `photo` and `links`. The letter opens in the visitor's own email app, so there's no server to set up.
 
-You can send people straight to a room or a thing: `yoursite.com/#hire-me`, or `yoursite.com/#hire-me/name-and-mark`.
+You can send people straight to a room or a thing: `yoursite.com/#hire-me`, or `yoursite.com/#hire-me/name-and-mark`. A project's own room works too: `yoursite.com/#the-work/loose-leaves/inside`. To show a time of day, add it before the `#`: `yoursite.com/?time=night`.
 
 ## See it on your computer
 
@@ -132,10 +170,11 @@ On GitHub, open **Settings**, then **Pages**, choose the `main` branch and save.
 | `content.js` | Your rooms and words |
 | `examples/` | A blank starter, and seven other people's versions |
 | `photos/` | Your photos |
-| `rooms/` | The eight rooms: their shapes, and how light falls in them |
+| `rooms/` | The eight rooms, and the one behind the pictures: their shapes, and how light falls in them |
 | `yard/` | The courtyard, the same way |
 | `rooms.js` | Everything inside the rooms |
-| `yard.js` | The sun, shadows, leaves, doors and turning |
+| `yard.js` | The sun, moon, lanterns, shadows, leaves, doors and turning |
+| `sound.js` | Everything you can hear |
 | `visit.js` | Words, keys, the list, the letter and the page of everything |
 | `check.js` | Finds mistakes in `content.js` while you're editing |
 | `style.css` | Type, colours and layout |

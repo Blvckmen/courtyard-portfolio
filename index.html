@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header id="top"><button id="home"></button><nav aria-label="Main"><button id="to-list" hidden></button><button id="to-all">Everything on one page</button></nav></header>
+<header id="top"><button id="home"></button><nav aria-label="Main"><button id="to-list" hidden></button><button id="to-time" class="only-3d"></button><button id="to-sound" class="only-3d" hidden></button><button id="to-all">Everything<span> on one page</span></button></nav></header>
 <main>
 <section id="yard" aria-label="The courtyard">
   <canvas id="scene" aria-hidden="true"></canvas>
@@ -39,6 +39,7 @@
 <script src="lib/three.js"></script>
 <script src="rooms.js"></script>
 <script src="yard.js"></script>
+<script src="sound.js"></script>
 <script src="visit.js"></script>
 <script src="check.js"></script>
 </body>

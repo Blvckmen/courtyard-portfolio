@@ -3,7 +3,7 @@ window.PORTFOLIO = {
   title: "Hold still", name: "Jonah Vey", job: "Photographs of people and tables", intro: "Turn round. The pictures are behind the doors.", accent: "#2F5D62", firstNumber: 1,
   rooms: [
     { kind: "gallery", name: "Pictures", line: "Eight I’d hang at home.", colour: "#EFEBE1", items: [
-      { title: "Two hundred candles", sub: "For a choir", photos: [{ file: "photos/candles.jpg", credit: "Mike Labrum" }], text: ["No lamps. Everyone lit one and stood very still."] },
+      { title: "Two hundred candles", sub: "For a choir", photos: [{ file: "photos/candles.jpg", credit: "Mike Labrum" }], text: ["No lamps. Everyone lit one and stood very still."], room: { line: "One evening, one take.", colour: "#3B322C", pictures: [{ file: "photos/candles.jpg", credit: "Mike Labrum", title: "Two hundred candles" }, { file: "photos/chandelier.jpg", credit: "Camille Brodard", title: "Before anyone arrived" }, { file: "photos/parlour.jpg", credit: "Benjamin Combs", title: "After everyone left" }], notes: [{ title: "The room", sub: "Dark by four, freezing by five." }, { title: "The rule", sub: "Nobody moves for two seconds." }], numbers: [["200", "candles"], ["1", "take"], ["2", "seconds"]] } },
       { title: "Window seat", sub: "Personal", photos: [{ file: "photos/window.jpg", credit: "Freddie Marriage" }], text: ["She’d forgotten I was there. That’s the whole job."] },
       { title: "Down, then left", sub: "Architecture", photos: [{ file: "photos/escalator.jpg", credit: "Erez Attias" }] },
       { title: "The house by the water", sub: "Travel", photos: [{ file: "photos/lodge.jpg", credit: "JCS Chen" }], text: ["Four days of rain for this."] },
