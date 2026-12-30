@@ -2,18 +2,23 @@
 
 These photographs are by other people. They were published on Unsplash in 2015 and 2016 under Creative Commons Zero (CC0), which lets anyone use them for free. Thank you to everyone who took them.
 
-| File | Used for | Photographer | Original |
-| --- | --- | --- | --- |
-| `photos/table.jpg` | 101 Blue breakfast room | [Alex](https://unsplash.com/@worthyofelegance) | [unsplash.com/photos/iNmouRApXYM](https://unsplash.com/photos/iNmouRApXYM) |
-| `photos/pancakes.jpg` | 106 Breakfast until two | [Ornella Binni](https://unsplash.com/@ornellabinni) | [unsplash.com/photos/2VV7hMEbS2Y](https://unsplash.com/photos/2VV7hMEbS2Y) |
-| `photos/flowers.jpg` | 101 Blue breakfast room | [Leonardo Wong](https://unsplash.com/@nardoleo) | [unsplash.com/photos/7pGehyH7o64](https://unsplash.com/photos/7pGehyH7o64) |
-| `photos/lodge.jpg` | 102 House on the bend | [JCS Chen](https://unsplash.com/@jcs_chen) | [unsplash.com/photos/sGblr5yVXiM](https://unsplash.com/photos/sGblr5yVXiM) |
-| `photos/shelf.jpg` | 103 The coat room | [Clark Street Mercantile](https://unsplash.com/@mercantile) | [unsplash.com/photos/vC-GqGbakJo](https://unsplash.com/photos/vC-GqGbakJo) |
-| `photos/window.jpg` | 104 Seat with a view | [Freddie Marriage](https://unsplash.com/@fredmarriage) | [unsplash.com/photos/X5pWCHBaMms](https://unsplash.com/photos/X5pWCHBaMms) |
-| `photos/reader.jpg` | 104 Seat with a view | [Samantha Sophia](https://unsplash.com/@samanthasophia) | [unsplash.com/photos/NaWKMlp3tVs](https://unsplash.com/photos/NaWKMlp3tVs) |
-| `photos/frames.jpg` | 105 Every colour we tried | [Jessica Ruscello](https://unsplash.com/@jruscello) | [unsplash.com/photos/-GUyf8ZCTHM](https://unsplash.com/photos/-GUyf8ZCTHM) |
-| `photos/parlour.jpg` | 107 Back parlour | [Benjamin Combs](https://unsplash.com/@b3njamin) | [unsplash.com/photos/5L4XAgMSno0](https://unsplash.com/photos/5L4XAgMSno0) |
-| `photos/chandelier.jpg` | 108 Supper room | [Camille Brodard](https://unsplash.com/@kmile_ch) | [unsplash.com/photos/e-YZnnoyvHc](https://unsplash.com/photos/e-YZnnoyvHc) |
-| `photos/candles.jpg` | 108 Supper room | [Mike Labrum](https://unsplash.com/@labrum777) | [unsplash.com/photos/fvl4b1gjpbk](https://unsplash.com/photos/fvl4b1gjpbk) |
+The businesses in the examples are made up, and have nothing to do with the photographers or the places in the pictures.
 
-The projects are made up for the example. The photographers, and the places in the photos, have no connection with this template. If you use it, replace these photos with your own and delete this file.
+| File | Used in | Photographer | Original |
+| --- | --- | --- | --- |
+| `photos/apricots.jpg` | studio, restaurant, school | [Anthony Legrand](https://unsplash.com/@ouangdrak78) | [unsplash.com/photos/zgTXw53Pdko](https://unsplash.com/photos/zgTXw53Pdko) |
+| `photos/beans.jpg` | restaurant, school | [Joshua Newton](https://unsplash.com/@joshuanewton) | [unsplash.com/photos/XpyD7z6AP4g](https://unsplash.com/photos/XpyD7z6AP4g) |
+| `photos/candles.jpg` | studio, restaurant, school | [Mike Labrum](https://unsplash.com/@labrum777) | [unsplash.com/photos/fvl4b1gjpbk](https://unsplash.com/photos/fvl4b1gjpbk) |
+| `photos/chandelier.jpg` | studio, school | [Camille Brodard](https://unsplash.com/@kmile_ch) | [unsplash.com/photos/e-YZnnoyvHc](https://unsplash.com/photos/e-YZnnoyvHc) |
+| `photos/escalator.jpg` | studio | [Erez Attias](https://unsplash.com/@erezattias) | [unsplash.com/photos/KqVHRmHVwwM](https://unsplash.com/photos/KqVHRmHVwwM) |
+| `photos/flowers.jpg` | studio, restaurant, clinic | [Leonardo Wong](https://unsplash.com/@nardoleo) | [unsplash.com/photos/7pGehyH7o64](https://unsplash.com/photos/7pGehyH7o64) |
+| `photos/frames.jpg` | studio, school | [Jessica Ruscello](https://unsplash.com/@jruscello) | [unsplash.com/photos/-GUyf8ZCTHM](https://unsplash.com/photos/-GUyf8ZCTHM) |
+| `photos/lodge.jpg` | studio, builder | [JCS Chen](https://unsplash.com/@jcs_chen) | [unsplash.com/photos/sGblr5yVXiM](https://unsplash.com/photos/sGblr5yVXiM) |
+| `photos/pages.jpg` | studio, school | [Patrick Tomasso](https://unsplash.com/@impatrickt) | [unsplash.com/photos/Oaqk7qqNh_c](https://unsplash.com/photos/Oaqk7qqNh_c) |
+| `photos/pancakes.jpg` | studio, restaurant, school | [Ornella Binni](https://unsplash.com/@ornellabinni) | [unsplash.com/photos/2VV7hMEbS2Y](https://unsplash.com/photos/2VV7hMEbS2Y) |
+| `photos/parlour.jpg` | studio, builder | [Benjamin Combs](https://unsplash.com/@b3njamin) | [unsplash.com/photos/5L4XAgMSno0](https://unsplash.com/photos/5L4XAgMSno0) |
+| `photos/pen.jpg` | studio | [Álvaro Serrano](https://unsplash.com/@alvaroserrano) | [unsplash.com/photos/hjwKMkehBco](https://unsplash.com/photos/hjwKMkehBco) |
+| `photos/pudding.jpg` | restaurant | [Sebastián León Prado](https://unsplash.com/@elmundoderabbit) | [unsplash.com/photos/B2JFNoufa-c](https://unsplash.com/photos/B2JFNoufa-c) |
+| `photos/shelf.jpg` | studio, builder | [Clark Street Mercantile](https://unsplash.com/@mercantile) | [unsplash.com/photos/vC-GqGbakJo](https://unsplash.com/photos/vC-GqGbakJo) |
+| `photos/table.jpg` | studio, restaurant, builder, school | [Alex](https://unsplash.com/@worthyofelegance) | [unsplash.com/photos/iNmouRApXYM](https://unsplash.com/photos/iNmouRApXYM) |
+| `photos/window.jpg` | studio, builder, school | [Freddie Marriage](https://unsplash.com/@fredmarriage) | [unsplash.com/photos/X5pWCHBaMms](https://unsplash.com/photos/X5pWCHBaMms) |
