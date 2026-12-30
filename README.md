@@ -1,35 +1,59 @@
-# Courtyard: a 3D website you walk around, for any kind of business
+# Courtyard: a 3D portfolio you walk around
 
-A free website set in a sunlit clay courtyard. There are eight doors, and behind each one is a real room: a gallery, a shop with prices on the shelves, a cinema, a library, a long table laid for lunch. Visitors walk in, look round, and open things.
+A free portfolio for designers, photographers, developers, illustrators and small studios. It's set in a sunlit clay courtyard with eight doors, and behind each one is a real room: your work in frames, your prices on shelves, your films on a big screen. Visitors walk in, look round and open things.
 
 ![Come in, painted in white on a clay wall under a tree](images/preview.jpg)
 
 ![A round clay hut with its doors open on to a bright gallery](images/preview-door.jpg)
 
-![A shop: nine things on wooden shelves, each with a price](images/preview-shop.jpg)
+![A room called Hire me: nine things on wooden shelves, each with a price](images/preview-shop.jpg)
 
 ![A green library with books facing outwards on the shelves](images/preview-library.jpg)
 
 - **Rooms, not pages.** Walk through a door and you're inside. Drag to look round. Turn back and you'll see the courtyard through the doorway.
-- **Things to open.** Drawers slide out, books come off the shelf, the cinema lights go down, and the clock in the post room tells the right time.
-- **For any industry.** You choose which rooms you need and what they're called. A restaurant's shop is its menu. A school's gallery is its pupils' work.
-- **Five complete examples:** a studio, a restaurant, a builder, a clinic and an evening school. Switch between them on the first wall.
-- **It takes enquiries.** Visitors can put things from the shop on a list, which becomes a letter to you. The post room says whether you're open now.
-- **Real light.** Sun falls through the windows and lamps glow on the walls, worked out in advance with the same method films use.
-- **One file to edit.** Everything is in `content.js`. You don't need to know any 3D.
+- **Things to open.** Drawers slide out, books come off the shelf, the cinema lights go down, and the clock in the last room tells the right time.
+- **It gets you hired.** Visitors put services or prints on a list, which becomes a letter to you.
+- **One file to edit.** Everything is in `content.js`, in plain words with notes beside them. You don't need to know any 3D.
+- **It tells you what's wrong.** Miss a comma and the page names the line. Misspell a photo and a note tells you which one.
 - **Everyone can use it.** It works on phones and with a keyboard, and respects reduced motion. Everything is also on one ordinary page, which people without 3D see straight away.
 - **No build step, no tracking**, and nothing loaded from other sites.
 
-The businesses and people in the examples are made up. The photographs are real, free to use, and credited in [PHOTOS.md](PHOTOS.md).
+The people and businesses in the examples are made up. The photographs are real, free to use, and credited in [PHOTOS.md](PHOTOS.md).
 
 ## Make it yours
 
 1. Click **Use this template** on GitHub, or download the ZIP.
-2. If one of the examples is close to what you do, copy it over `content.js`: for a restaurant, copy `examples/kitchen.js`.
-3. Put your photos in the `photos` folder. About 1,500 pixels on the long side is plenty.
-4. Open `content.js` in any text editor and change the words. It has notes beside each part.
-5. Change the four marked lines at the top of `index.html`. Search engines and shared links read those.
-6. Delete the `examples` line in `content.js`, the `examples` folder, the photos you don't use and `PHOTOS.md`.
+2. Open the folder in a code editor. [VS Code](https://code.visualstudio.com) is free, and underlines mistakes as you type.
+3. Choose where to start: change the words in `content.js`, or copy one of these over it.
+
+   | Start from | If you are |
+   | --- | --- |
+   | `examples/starter.js` | Happy with a short, blank version |
+   | `examples/photographer.js` | A photographer |
+   | `examples/developer.js` | A developer |
+   | `examples/studio.js` | A studio with a team |
+
+4. Put your photos in the `photos` folder. About 1,500 pixels on the long side is plenty.
+5. Change your name, title and colour at the top of `content.js`, then work down room by room.
+6. Change the four marked lines at the top of `index.html`. Search engines and shared links read those.
+7. When you're done, delete the `examples` part of `content.js`, the `examples` folder, the photos you don't use and `PHOTOS.md`.
+
+### Quick changes
+
+| To | Do this in `content.js` |
+| --- | --- |
+| Change the colour of lamps, chairs and prices | Change `accent` |
+| Paint a room | Add `colour: "#C9D6CF",` under its name |
+| Move a room to another door | Move its whole block up or down |
+| Close a room | Delete its block, from `{` to `},` |
+| Rename a room | Change its `name` |
+| Add a project | Copy the block near the top of the file into the room's `items` |
+| Change the order of projects | Move their blocks. The first one hangs opposite the door |
+
+### When something looks wrong
+
+- **A yellow note with a line number:** go to that line. It's usually a missing comma or quote, there or on the line above.
+- **"Things to check in content.js":** open it for a list, such as a photo that can't be found or a misspelt word. You only see this on your own computer, never on the live site.
 
 ## The rooms
 
@@ -48,43 +72,44 @@ Use up to eight, in any order. You can use the same kind twice, or leave kinds o
 
 The things go into the room in the order you write them. If you add more than a room holds, the extra ones still appear on the page of everything.
 
-Some ways to use them:
+### Not a creative?
 
-| | Studio | Restaurant | Builder | Clinic | School |
-| --- | --- | --- | --- | --- | --- |
-| `gallery` | The work | The dishes | Finished houses | The rooms | Pupils' work |
-| `shop` | Services | The menu | Fixed-price jobs | Appointments | Classes |
-| `library` | Articles | Recipes | Advice | Common questions | Reading lists |
-| `table` | The team | The kitchen | The crew | The doctors | The teachers |
+It works for other businesses too. There are examples for a restaurant, a builder, a clinic and a school in the `examples` folder: a restaurant's shelves are its menu, and a clinic's library answers common questions.
 
-## Add a room
+## What goes in a room
 
 ```js
 {
-  kind: 'gallery', name: 'Finished houses', line: 'Go on, open a cupboard.',
-  colour: '#C9D6CF',
+  kind: "gallery",
+  name: "The work",
+  line: "Start with the big one.",
   items: [
-    { title: 'Mill Lane', sub: 'Kitchen, 2026', photos: ['photos/mill.jpg'],
-      text: ['One paragraph.', 'Another paragraph.'],
-      more: [['Took', 'Nine weeks']],
-      link: 'https://example.com', linkText: 'See the house' }
-  ]
+    {
+      title: "Mill Lane",
+      sub: "Book cover, 2026",
+      photos: ["photos/mill.jpg"],
+      text: ["One paragraph.", "Another paragraph."],
+      more: [["Client", "Mill Press"]],
+      link: "https://example.com",
+      linkText: "See the book",
+    },
+  ],
 },
 ```
 
 | Part of an item | What it does |
 | --- | --- |
 | `title`, `sub`, `text` | The words. `text` can have several paragraphs |
-| `photos` | One or more. The first is the one in the room. To add a description or a credit, write `{ file: 'photos/a.jpg', alt: 'A red door', credit: 'Ama Owusu' }`. Without a photo you get a printed poster made from the title |
-| `price` | For the shop, on the shelf label. Any words work: `'from £300'`, `'ask'` |
+| `photos` | One or more. The first is the one in the room. To add a description or a credit, write `{ file: "photos/a.jpg", alt: "A red door", credit: "Who took it" }`. Without a photo you get a printed poster made from the title |
+| `price` | For the shop, on the shelf label. Any words work: `"from £300"`, `"ask"` |
 | `big` | A number or date, for the first room and the notes on the wall |
 | `more` | Small facts, as pairs of label and value |
 | `link`, `linkText` | A button |
-| `video` | For the cinema: `'videos/film.mp4'`. It plays silently on the big screen, and the card beside it has a player with sound |
+| `video` | For the cinema: `"videos/film.mp4"`. It plays silently on the big screen, and the card beside it has a player with sound |
 
 The post room is different: it has `email`, `phone`, `hours`, `address`, `map`, `photo` and `links`. The letter opens in the visitor's own email app, so there's no server to set up.
 
-You can send people straight to a room or a thing: `yoursite.com/#the-shop`, or `yoursite.com/#the-shop/yard-mug`.
+You can send people straight to a room or a thing: `yoursite.com/#hire-me`, or `yoursite.com/#hire-me/name-and-mark`.
 
 ## See it on your computer
 
@@ -105,13 +130,14 @@ On GitHub, open **Settings**, then **Pages**, choose the `main` branch and save.
 | File | What it does |
 | --- | --- |
 | `content.js` | Your rooms and words |
-| `examples/` | The same site for four other kinds of business |
+| `examples/` | A blank starter, and seven other people's versions |
 | `photos/` | Your photos |
 | `rooms/` | The eight rooms: their shapes, and how light falls in them |
 | `yard/` | The courtyard, the same way |
 | `rooms.js` | Everything inside the rooms |
 | `yard.js` | The sun, shadows, leaves, doors and turning |
 | `visit.js` | Words, keys, the list, the letter and the page of everything |
+| `check.js` | Finds mistakes in `content.js` while you're editing |
 | `style.css` | Type, colours and layout |
 | `lib/`, `fonts/` | three.js and the typefaces, with their licences |
 

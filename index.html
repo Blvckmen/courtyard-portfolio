@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <!-- Change these four lines. Search engines and shared links read them, and they can't read content.js. -->
-<title>Open Yard: software, pictures and good signs</title>
-<meta name="description" content="Open Yard makes software, pictures and good signs. Stand in the courtyard, pick a door and look round the rooms.">
-<meta property="og:title" content="Open Yard">
-<meta property="og:description" content="Stand in the courtyard, pick a door and look round the rooms.">
+<title>Ama Verrell: design, pictures and painted signs</title>
+<meta name="description" content="Ama Verrell is an independent designer. Stand in the courtyard, pick a door and look round her work.">
+<meta property="og:title" content="Ama Verrell">
+<meta property="og:description" content="Stand in the courtyard, pick a door and look round her work.">
 
 <!-- For a picture on shared links, put your site's full address here and remove the arrows around the line. -->
 <!-- <meta property="og:image" content="https://yoursite.com/images/preview.jpg"> -->
@@ -33,10 +33,13 @@
 <p id="says" class="unseen" role="status"></p>
 <noscript><p class="help">This page needs JavaScript. Turn it on in your browser's settings, then reload the page.</p></noscript>
 
+<!-- If content.js has a mistake, this remembers which line it's on, so the page can tell you -->
+<script>addEventListener('error', e => { if (!window.PORTFOLIO && /content\.js/.test(e.filename || '')) window.MISTAKE = { line: e.lineno, what: e.message }; });</script>
 <script src="content.js"></script>
 <script src="lib/three.js"></script>
 <script src="rooms.js"></script>
 <script src="yard.js"></script>
 <script src="visit.js"></script>
+<script src="check.js"></script>
 </body>
 </html>
