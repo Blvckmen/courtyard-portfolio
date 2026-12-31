@@ -308,6 +308,7 @@ window.PORTFOLIO = {
   examples: {
     mine: "A designer",
     photographer: "A photographer",
+    filmmaker: "A filmmaker",
     developer: "A developer",
     studio: "A studio",
     kitchen: "A restaurant",

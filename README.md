@@ -1,6 +1,6 @@
 # Courtyard: a 3D portfolio you walk around
 
-A free portfolio for designers, photographers, developers, illustrators and small studios. It's set in a sunlit clay courtyard with eight doors, and behind each one is a real room: your work in frames, your prices on shelves, your films on a big screen. Visitors walk in, look round and open things.
+A free portfolio for designers, photographers, filmmakers, developers, illustrators and small studios. It's set in a sunlit clay courtyard with eight doors, and behind each one is a real room: your work in frames, your prices on shelves, your films on a big screen. Visitors walk in, look round and open things.
 
 ![A clay village from the air, with the designer's name painted on the ground](images/preview-air.jpg)
 
@@ -18,6 +18,8 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 
 ![A room called Hire me: nine things on wooden shelves, each with a price](images/preview-shop.jpg)
 
+![A small cinema with red seats, showing a film of two surfers, and a card with a Watch button](images/preview-cinema.jpg)
+
 ![A green library with books facing outwards on the shelves](images/preview-library.jpg)
 
 - **An arrival.** The first time someone visits, they fly in over the village, across your name painted on the ground, over the roofs and down into the courtyard. It takes under ten seconds, and anyone can skip it.
@@ -26,6 +28,7 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 - **Rooms, not pages.** Walk through a door and you're inside. Drag to look round. Turn back and you'll see the courtyard through the doorway.
 - **Made for thumbs.** On a phone, one swipe turns one door, and a tap or a swipe up takes you in. Slide along the numbers to spin round. In a room, swipe for the next thing and pull the card down to put it away.
 - **Walk into a picture.** Any project can have a room of its own behind its picture: more photos, the story, the numbers, what the client said, and a before and after you can slide between.
+- **Made for films too.** Paste a Vimeo or YouTube link, or use a film file, and it plays full size with one press. Clips run silently on the cinema screen and inside their frames, wide and upright films keep their shape, and a showreel button can sit on the first wall. [See it as a filmmaker](https://blvckmen.github.io/courtyard-portfolio/?as=filmmaker).
 - **Morning, day, evening and night.** The courtyard follows your visitor's clock, from low morning sun to lanterns and stars. They can change it too.
 - **Sound, if they want it.** Leaves, birds, footsteps, a creaking door, rain on the library roof. It's silent until someone presses the button, and made in the browser, so there are no sound files.
 - **Things to open.** Drawers slide out, books come off the shelf, the cinema lights go down, and the clock in the last room tells the right time.
@@ -33,7 +36,7 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 - **One file to edit.** Everything is in `content.js`, in plain words with notes beside them. You don't need to know any 3D.
 - **It tells you what's wrong.** Miss a comma and the page names the line. Misspell a photo and a note tells you which one.
 - **Everyone can use it.** It works on phones and with a keyboard, and respects reduced motion. Everything is also on one ordinary page, which people without 3D see straight away.
-- **No build step, no tracking**, and nothing loaded from other sites.
+- **No build step, no tracking**, and nothing loaded from other sites, unless you add a Vimeo or YouTube film and someone presses Watch.
 
 The people and businesses in the examples are made up. The photographs are real, free to use, and credited in [PHOTOS.md](PHOTOS.md).
 
@@ -47,6 +50,7 @@ The people and businesses in the examples are made up. The photographs are real,
    | --- | --- |
    | `examples/starter.js` | Happy with a short, blank version |
    | `examples/photographer.js` | A photographer |
+   | `examples/filmmaker.js` | A filmmaker, videographer or cinematographer |
    | `examples/developer.js` | A developer |
    | `examples/studio.js` | A studio with a team |
 
@@ -126,7 +130,18 @@ It works for other businesses too. There are examples for a restaurant, a builde
 | `big` | A number or date, for the first room and the notes on the wall |
 | `more` | Small facts, as pairs of label and value |
 | `link`, `linkText` | A button |
-| `video` | For the cinema: `"videos/film.mp4"`. It plays silently on the big screen, and the card beside it has a player with sound |
+| `watch` | One film on Vimeo or YouTube: `"https://vimeo.com/123456789"`. It adds a **Watch** button that plays it full size, with sound |
+| `video` | A film file: `"films/film.mp4"`. It plays silently on the cinema screen, or inside its frame on a wall, and full size from the **Watch** button. With `watch` as well, this is the silent clip and `watch` is the whole film |
+
+### Showing films
+
+To put a showreel button on the first wall, add this near the top of `content.js`:
+
+```js
+reel: { title: "Showreel 2026", watch: "https://vimeo.com/123456789" },
+```
+
+Use `video: "films/reel.mp4"` instead of `watch` for a film file. Keep files short, about 10 MB or less, and put full-length films on Vimeo or YouTube. Vimeo and YouTube load only when someone presses Watch. Private Vimeo films need their full link, including the part after the number.
 
 ### A room behind a picture
 
@@ -180,8 +195,9 @@ On GitHub, open **Settings**, then **Pages**, choose the `main` branch and save.
 | File | What it does |
 | --- | --- |
 | `content.js` | Your rooms and words |
-| `examples/` | A blank starter, and seven other people's versions |
+| `examples/` | A blank starter, and eight other people's versions |
 | `photos/` | Your photos |
+| `films/` | Your film files |
 | `rooms/` | The eight rooms, and the one behind the pictures: their shapes, and how light falls in them |
 | `yard/` | The courtyard, the village and the land, the same way |
 | `rooms.js` | Everything inside the rooms |
