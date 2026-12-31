@@ -24,6 +24,7 @@ A free portfolio for designers, photographers, developers, illustrators and smal
 - **The view from above.** One button lifts you over the roofs, where every door has a label. Drag to turn, and choose one to land in front of it.
 - **Light you can see.** Sunbeams come down through the leaves and in at the windows, dust drifts in them, and a pool reflects whatever is behind it. Each time of day has its own colours, like a film. After dark there are fireflies.
 - **Rooms, not pages.** Walk through a door and you're inside. Drag to look round. Turn back and you'll see the courtyard through the doorway.
+- **Made for thumbs.** On a phone, one swipe turns one door, and a tap or a swipe up takes you in. Slide along the numbers to spin round. In a room, swipe for the next thing and pull the card down to put it away.
 - **Walk into a picture.** Any project can have a room of its own behind its picture: more photos, the story, the numbers, what the client said, and a before and after you can slide between.
 - **Morning, day, evening and night.** The courtyard follows your visitor's clock, from low morning sun to lanterns and stars. They can change it too.
 - **Sound, if they want it.** Leaves, birds, footsteps, a creaking door, rain on the library roof. It's silent until someone presses the button, and made in the browser, so there are no sound files.
