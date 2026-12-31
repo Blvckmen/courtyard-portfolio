@@ -1,5 +1,7 @@
 # Courtyard: a 3D portfolio you walk around
 
+**[Try it live](https://blvckmen.github.io/courtyard-portfolio/)**, on a phone or a computer.
+
 A free portfolio for designers, photographers, developers, illustrators and small studios. It's set in a sunlit clay courtyard with eight doors, and behind each one is a real room: your work in frames, your prices on shelves, your films on a big screen. Visitors walk in, look round and open things.
 
 ![A clay village from the air, with the designer's name painted on the ground](images/preview-air.jpg)
