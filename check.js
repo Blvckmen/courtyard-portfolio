@@ -1,8 +1,14 @@
 /* Courtyard portfolio template. Copyright (c) 2026 Daniel Obeng, danielobeng.dev. MIT licence. */
 /* A helper for you, not for visitors. While you're editing on your own computer, it reads content.js and lists anything that looks wrong.
-   It does nothing on a live site. */
+   It does nothing on a live site. With Node installed you can also run it in a terminal: node check.js */
 (async () => {
-  const me = window.PORTFOLIO, here = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname); if (!me || !here || new URLSearchParams(location.search).has('as')) return;
+  const node = typeof window === 'undefined', fs = node && require('fs'); let me, head;
+  if (node) {
+    const w = {}; process.chdir(__dirname); head = fs.readFileSync('index.html', 'utf8');
+    try { require('vm').runInNewContext(fs.readFileSync('content.js', 'utf8'), { window: w }, { filename: 'content.js' }); } catch (e) { const line = /content\.js:(\d+)/.exec(e.stack || ''); console.error(`content.js has a mistake in it, on or just above line ${line ? line[1] : '?'}: ${e.message}\nIt's nearly always a missing comma or quote.`); process.exit(1); }
+    me = w.PORTFOLIO; if (!me) { console.error('content.js has to start with window.PORTFOLIO = {'); process.exit(1); }
+  } else { me = window.PORTFOLIO; head = document.head.innerHTML; }
+  const here = node || location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname); if (!me || !here || (!node && new URLSearchParams(location.search).has('as'))) return;
   const HOLDS = { hello: 8, gallery: 8, workshop: 10, shop: 9, cinema: Infinity, library: 12, table: 9, post: 0 }, list = v => Array.isArray(v) ? v : v ? [v] : [], notes = [], say = t => notes.includes(t) || notes.push(t);
   const TOP = ['title', 'name', 'job', 'intro', 'accent', 'firstNumber', 'time', 'sound', 'flyIn', 'film', 'rooms', 'examples', 'credit'], ROOM = ['kind', 'name', 'line', 'colour', 'color', 'items', 'id', 'number', 'email', 'phone', 'hours', 'address', 'map', 'photo', 'links'], ITEM = ['title', 'sub', 'text', 'photos', 'photo', 'price', 'big', 'more', 'link', 'linkText', 'video', 'id', 'room'], PLACE = ['line', 'colour', 'color', 'pictures', 'notes', 'numbers', 'before', 'after', 'compareTitle', 'compareText', 'quote'];
   /* The nearest word we know, for typing slips */
@@ -18,8 +24,16 @@
     items.forEach((it, k) => { const w = `${at}, ${it?.title ? `“${it.title}”` : `thing ${k + 1}`}`; if (!it || typeof it !== 'object') return say(`${w}: it should be inside { }.`); words(it, ITEM, w); if (!it.title) say(`${w}: it needs a title.`); list(it.photos ?? it.photo).forEach(p => file(p?.file || p, w)); if (it.video) file(it.video, w); const o = it.room; if (o) { const v = `${w}, its room`; words(o, PLACE, v); colour(o.colour || o.color, v); if (!['gallery', 'hello', 'table'].includes(r.kind)) say(`${v}: only pictures in frames can have a room behind them, so this one only shows on the page of everything.`); list(o.pictures).forEach(p => file(p?.file || p, v)); for (const p of [o.before, o.after]) if (p) file(p.file || p, v); if (!o.before !== !o.after) say(`${v}: before and after need each other. One is missing.`); for (const [n, a, t] of [[4, o.pictures, 'pictures'], [3, o.notes, 'notes'], [3, o.numbers, 'numbers']]) if (list(a).length > n) say(`${v}: it has ${list(a).length} ${t} and room for ${n}.`); if (o.numbers && !list(o.numbers).every(Array.isArray)) say(`${v}: numbers should look like [["40", "covers"], ["3", "weeks"]].`); } if (it.more && !list(it.more).every(m => Array.isArray(m) && m.length === 2)) say(`${w}: more should look like [["Year", "2026"], ["Took", "A week"]].`); });
   });
   if (me.time && !['auto', 'morning', 'day', 'evening', 'night'].includes(me.time)) say(`time: "${me.time}" isn't one it knows. Use "auto", "morning", "day", "evening" or "night".`);
+  /* Once the name is yours, look for anything left over from the example */
+  if (me.name && me.name !== 'Ama Verrell') {
+    const all = JSON.stringify(me), plain = head.replace(/<!--[\s\S]*?-->/g, '');
+    if (/Ama Verrell/.test(plain)) say('index.html still says Ama Verrell in the lines at the top. Search engines and shared links read those.');
+    if (/og:image"[^>]*blvckmen\.github\.io/i.test(plain)) say('index.html still has the example’s picture for shared links. Put your own address in that line, and your own picture in images/preview.jpg.');
+    if (/@example\.com/.test(all)) say('There’s still an @example.com email address.'); if (/\/\/example\.com/.test(all)) say('There’s still a link to example.com.'); if (/Verrell/.test(all)) say('Some of the words still mention Ama Verrell.');
+  }
   /* Pictures are loaded and not fetched, so that this works from a folder too */
-  await Promise.all([...files].map(([f, where]) => new Promise(done => { const film = /\.(mp4|webm|mov|m4v)$/i.test(f), e = film ? document.createElement('video') : new Image(); const end = bad => { if (bad) say(`${where}: can't find ${f}. Check the spelling, and capital letters too.`); done(); }; e.onerror = () => end(true); e[film ? 'onloadedmetadata' : 'onload'] = () => end(false); if (film) e.preload = 'metadata'; e.src = f; setTimeout(done, 8000); })));
-  if (!notes.length) return console.info('content.js looks good.'); console.warn('content.js:\n- ' + notes.join('\n- '));
+  if (node) for (const [f, where] of files) { let at = '.', ok = true; for (const bit of f.split(/[?#]/)[0].split('/').filter(b => b && b !== '.')) { ok = ok && fs.existsSync(at) && fs.statSync(at).isDirectory() && fs.readdirSync(at).includes(bit); at += '/' + bit; } if (!ok) say(`${where}: can't find ${f}. Check the spelling, and capital letters too.`); }
+  else await Promise.all([...files].map(([f, where]) => new Promise(done => { const film = /\.(mp4|webm|mov|m4v)$/i.test(f), e = film ? document.createElement('video') : new Image(); const end = bad => { if (bad) say(`${where}: can't find ${f}. Check the spelling, and capital letters too.`); done(); }; e.onerror = () => end(true); e[film ? 'onloadedmetadata' : 'onload'] = () => end(false); if (film) e.preload = 'metadata'; e.src = f; setTimeout(done, 8000); })));
+  if (!notes.length) return console.info('content.js looks good.'); if (node) { console.log(`${notes.length} to check:\n- ${notes.join('\n- ')}`); process.exitCode = 1; return; } console.warn('content.js:\n- ' + notes.join('\n- '));
   const box = document.createElement('details'), top = document.createElement('summary'), ul = document.createElement('ul'); box.id = 'check'; top.textContent = `${notes.length} ${notes.length === 1 ? 'thing' : 'things'} to check in content.js`; for (const t of notes) ul.append(Object.assign(document.createElement('li'), { textContent: t })); box.append(top, ul, Object.assign(document.createElement('p'), { textContent: 'Only you see this, while you’re working on your own computer.' })); document.body.append(box);
 })();

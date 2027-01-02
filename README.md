@@ -54,8 +54,18 @@ The people and businesses in the examples are made up. The photographs are real,
 
 4. Put your photos in the `photos` folder. About 1,500 pixels on the long side is plenty.
 5. Change your name, title and colour at the top of `content.js`, then work down room by room.
-6. Change the four marked lines at the top of `index.html`. Search engines and shared links read those.
+6. Change the marked lines at the top of `index.html`. Search engines and shared links read those. One of them is the picture people see when your link is shared: put your own address there, and your own picture in `images/preview.jpg`.
 7. When you're done, delete the `examples` part of `content.js`, the `examples` folder, the photos you don't use and `PHOTOS.md`.
+
+### Or let an AI assistant do it
+
+Open the project in any AI assistant that can edit files, and paste this. It has its own guide in `AGENTS.md`.
+
+```
+Read AGENTS.md in this project, then help me make this portfolio mine.
+Ask me for what you need, a few questions at a time. Use only what I tell you: don't invent clients, numbers, quotes or awards.
+When you've finished, run the checker and tell me what's still sample text.
+```
 
 ### Quick changes
 
@@ -76,7 +86,7 @@ The people and businesses in the examples are made up. The photographs are real,
 ### When something looks wrong
 
 - **A yellow note with a line number:** go to that line. It's usually a missing comma or quote, there or on the line above.
-- **"Things to check in content.js":** open it for a list, such as a photo that can't be found or a misspelt word. You only see this on your own computer, never on the live site.
+- **"Things to check in content.js":** open it for a list, such as a photo that can't be found or a misspelt word. You only see this on your own computer, never on the live site. With Node installed, `node check.js` gives the same list.
 
 ## The rooms
 
@@ -182,6 +192,7 @@ On GitHub, open **Settings**, then **Pages**, choose the `main` branch and save.
 | File | What it does |
 | --- | --- |
 | `content.js` | Your rooms and words |
+| `AGENTS.md` | A guide for AI assistants |
 | `examples/` | A blank starter, and seven other people's versions |
 | `photos/` | Your photos |
 | `rooms/` | The eight rooms, and the one behind the pictures: their shapes, and how light falls in them |
