@@ -3,19 +3,19 @@
 
    YOUR FILMS
      watch: "https://vimeo.com/123456789",     Paste the link to one film on Vimeo or YouTube. It plays full size when someone presses Watch.
-     video: "films/low-tide.mp4",              A film file. It also plays silently on the cinema screen, and inside its frame on a gallery wall.
+     video: "films/low-tide.mp4",              A film file. It also plays silently on the big screen, and inside its frame on the tree.
    Use both to have a short silent clip in the room and the whole film behind the Watch button.
    Keep each clip under about 10 MB: ten or fifteen seconds at 1280 pixels wide is plenty. Wide and upright films keep their shape. */
 window.PORTFOLIO = {
   title: "Quiet, please", name: "Adjoa Lind", job: "Director and cinematographer", intro: "Films for people with something to say, and for people who’d rather not say it.",
-  accent: "#B4472B", firstNumber: 1, time: "evening",
+  accent: "#B4472B", time: "evening",
 
   // The button on the first wall. It plays straight away, for people with one minute to spare
   reel: { title: "Showreel 2026", sub: "Fifteen shots in twenty seconds", video: "films/reel.mp4", photo: "photos/torch.jpg", more: [["Directed and shot by", "Adjoa Lind"]] },
 
   rooms: [
     // ----- Your films, on the big screen. Put the best one first -----------------------------------
-    { kind: "cinema", name: "Screening room", line: "Seven films and a reel. The lights go down by themselves.", items: [
+    { kind: "water", name: "Screening room", line: "Seven films and a reel. Every one plays twice, once at your feet.", items: [
       { title: "Showreel 2026", sub: "Twenty seconds", video: "films/reel.mp4", photos: ["photos/torch.jpg"], text: ["Everything in the other films, faster."], more: [["Directed and shot by", "Adjoa Lind"]] },
       { title: "Low Tide", sub: "Short film", video: "films/low-tide.mp4", photos: ["photos/rocks.jpg"], text: ["Two people walk to the end of a beach to say one sentence. The tide comes in before they manage it."], more: [["Role", "Director, camera"], ["Length", "9 minutes"], ["Year", "2026"]] },
       { title: "Two Hundred Candles", sub: "Documentary", video: "films/two-hundred-candles.mp4", photos: ["photos/candles.jpg"], text: ["A choir that rehearses in the dark, and the woman who lights the room."], more: [["Role", "Director, camera"], ["Length", "24 minutes"], ["Year", "2025"]] },
@@ -27,7 +27,7 @@ window.PORTFOLIO = {
     ] },
 
     // ----- How they were made. A picture with a film in it starts to move when you come up to it ----
-    { kind: "gallery", name: "How we made them", line: "Walk into a picture to see behind it.", colour: "#4A4642", items: [
+    { kind: "tree", name: "How we made them", line: "Walk into a picture to see behind it.", items: [
       { title: "Low Tide", sub: "Four mornings, one tide table", video: "films/low-tide.mp4", photos: [{ file: "photos/rocks.jpg", credit: "Kace Rodriguez" }], text: ["The gap in those rocks lines up with the sun for eleven minutes a day. The whole film was planned backwards from that."], more: [["Crew", "Four people"], ["Shot in", "Four mornings"]],
         room: { line: "Eleven good minutes a day.", colour: "#D9DCD6", before: "photos/rocks-flat.jpg", after: "photos/rocks.jpg", compareTitle: "Out of the camera, and after the grade", compareText: ["Slide the line. We kept the sand warm and let everything else go cold, because she’s leaving and he isn’t."],
           pictures: [{ file: "photos/rocks.jpg", credit: "Kace Rodriguez", title: "The gap", text: ["We found it in January and came back in May."] }, { file: "photos/walk.jpg", credit: "Seth Doyle", title: "The long walk", text: ["One take, on a long lens, from so far away that the actors forgot about us."] }, { file: "photos/beach.jpg", credit: "Neil Thomas", title: "The last shot", text: ["Nobody planned the reflection. We just didn’t say “cut”."] }],
@@ -47,26 +47,16 @@ window.PORTFOLIO = {
       { title: "Places I keep going back to", sub: "Scouting", photos: [{ file: "photos/cove.jpg", credit: "Joseph Barrientos" }], text: ["I have a folder of these. Tell me what you’re making and I’ll tell you where."] },
     ] },
 
-    { kind: "hello", name: "About me", line: "Usually behind the camera.", items: [
-      { title: "I shoot what people do with their hands", photos: [{ file: "photos/window.jpg", credit: "Freddie Marriage" }], text: ["I’m Adjoa. I direct small films and shoot other people’s bigger ones.", "I started on a borrowed phone, filming my uncle mending radios. I still think a person doing something well is the best thing you can point a lens at."] },
-      { big: "9", title: "years filming", text: ["Three as an assistant, carrying things. Six behind the camera."] }, { big: "31", title: "films finished", text: ["And two that aren’t, which I’m not ready to talk about."] }, { big: "1", title: "borrowed phone", text: ["I gave it back. He still has it."] },
-      { big: "2017", title: "Runner", sub: "Tea, tape and parking.", text: ["The best way to learn a set is to be sent across it forty times a day."] }, { big: "2020", title: "Camera assistant", sub: "Two years of pulling focus.", text: ["If you did it well, nobody noticed. I liked that."] }, { big: "2022", title: "First film", sub: "Nine minutes, eleven screenings.", text: ["Made with friends, paid for with weddings."] }, { big: "Now", title: "Booking for spring", sub: "One long job, or a few short ones.", text: ["Send me the idea, even if it’s one line. One line is often the best version."] },
+    { kind: "radio", name: "About me", line: "Usually behind the camera. Press a button.", items: [
+      { big: "2017", title: "Runner", sub: "Tea, tape and parking.", photos: [{ file: "photos/window.jpg", credit: "Freddie Marriage" }], text: ["I’m Adjoa. I direct small films and shoot other people’s bigger ones. I started on a borrowed phone, filming my uncle mending radios.", "The best way to learn a set is to be sent across it forty times a day."] },
+      { big: "2020", title: "Camera assistant", sub: "Two years of pulling focus.", text: ["If you did it well, nobody noticed. I liked that."] }, { big: "2022", title: "First film", sub: "Nine minutes, eleven screenings.", text: ["Made with friends, paid for with weddings."] }, { big: "Now", title: "Booking for spring", sub: "One long job, or a few short ones.", text: ["Send me the idea, even if it’s one line. One line is often the best version."] },
+      { big: "Tomas", title: "“She waited for the light.”", sub: "Tomas Reiner, producer", text: ["“Like it was a member of the cast. Then she finished early.”"] }, { big: "Ines", title: "“She asks me first.”", sub: "Ines Okafor, sound", text: ["“The only director I know who asks me before she chooses the room.”"] }, { big: "Marta", title: "“Her rushes are labelled.”", sub: "Marta Vig, editor", text: ["“I nearly cried.”"] },
     ] },
 
-    { kind: "shop", name: "Hire me", line: "Day rates, and what comes with them.", items: [
+    { kind: "plates", name: "Hire me", line: "Day rates, and what comes with them.", items: [
       { title: "A day of filming", price: "£650", text: ["Me, a camera, sound and three small lights. Up to ten hours, with lunch."] }, { title: "A film for your business", price: "from £2,400", text: ["Two minutes. One day of filming, an edit, music with the right licence, and subtitles."] }, { title: "A music video", price: "from £3,000", text: ["We talk about the song first and the camera last."] },
-      { title: "Upright films, a set of six", price: "£1,100", photos: [{ file: "photos/tunnel.jpg", credit: "David East" }], text: ["Shot in one day for phones, with captions. Enough for six weeks."] }, { title: "Your event", price: "from £900", text: ["A two-minute film within five days, and a thirty-second one by the next morning."] }, { title: "Drone, half a day", price: "£380", photos: [{ file: "photos/surfers.jpg", credit: "Seth Doyle" }], text: ["Licensed and insured. I check the airspace, and you check the weather."] },
-      { title: "Colour grade", price: "£320 a day", photos: [{ file: "photos/swimmer-flat.jpg", credit: "Julia Joppien" }], text: ["Send me the flat pictures. You’ll get back the ones you remember."] }, { title: "Cinematographer, on your film", price: "ask", text: ["For directors who want somebody to look after the pictures while they look after the people."] }, { title: "An hour on your script", price: "£70", text: ["I’ll tell you which scenes are expensive, and which ones only look it."] },
-    ] },
-
-    { kind: "workshop", name: "How it goes", line: "Four steps, and what’s in the van.", items: [
-      { title: "Tell me the story", sub: "In one minute, out loud.", text: ["If you can say it, we can film it. If you can’t, we’ll work on that first. It’s cheaper than a camera."] }, { title: "Walk the place", sub: "At the time of day we’ll film.", text: ["I bring a compass, a tape measure and biscuits. Most problems are visible by the second biscuit."] }, { title: "Film it", sub: "Small crew, quiet voices.", text: ["Nobody shouts. You’ll get a list the night before with every shot and when lunch is."] }, { title: "Two rounds of changes", sub: "Then it’s finished.", text: ["The first cut arrives within ten days. You can change what you like, twice. You get the film in every size you need."] },
-      { title: "Cameras", sub: "Two bodies", text: ["One for a tripod, and one that fits in a coat."] }, { title: "Lenses", sub: "24, 35, 50, 85", text: ["If I could only keep one, it’d be the 35."] }, { title: "Sound", sub: "The half people forget", text: ["Two radio mics, one on a pole, and a blanket for noisy fridges."] }, { title: "Lights", sub: "Three small, one bedsheet", text: ["The bedsheet has been in more films than I have."] }, { title: "Backups", sub: "Three copies, two places", text: ["Before anyone goes home. I’ve never lost a shot, and this drawer is why."] }, { title: "Tape", sub: "Six colours", text: ["Nobody knows what the green one is for."] },
-    ] },
-
-    { kind: "table", name: "Who I work with", line: "The crew eats together. Find a name card.", items: [
-      { title: "Tomas Reiner", sub: "Producer", text: ["“She waited for the light like it was a member of the cast. Then she finished early.”"] }, { title: "Ines Okafor", sub: "Sound", text: ["“The only director I know who asks me before she chooses the room.”"] }, { title: "The Night Line", sub: "Band", text: ["“We thought we needed dancers. We needed a car park.”"] }, { title: "Bay Swimmers", sub: "Client", text: ["“Forty new members, and most of them now know how cold it is.”"] }, { title: "Marta Vig", sub: "Editor", text: ["“Her rushes are labelled. I nearly cried.”"] }, { title: "Your name", sub: "This seat’s free", text: ["Lunch is at one. There’s always a vegetarian option and it’s always the better one."] },
-      { title: "The first screening", photos: [{ file: "photos/chandelier.jpg", credit: "Camille Brodard" }], text: ["Every film gets one, even the short ones. The crew sits at the front."] },
+      { title: "Upright films, a set of six", price: "£1,100", photos: [{ file: "photos/tunnel.jpg", credit: "David East" }], text: ["Shot in one day for phones, with captions. Enough for six weeks."] }, 
+      { title: "Colour grade", price: "£320 a day", photos: [{ file: "photos/swimmer-flat.jpg", credit: "Julia Joppien" }], text: ["Send me the flat pictures. You’ll get back the ones you remember."] }, { title: "An hour on your script", price: "£70", text: ["I’ll tell you which scenes are expensive, and which ones only look it."] },
     ] },
 
     { kind: "library", name: "Before we film", line: "Questions people ask me.", items: [
@@ -74,7 +64,7 @@ window.PORTFOLIO = {
     ] },
 
     // ----- Contact.  ask  is the hint in the empty letter -----------------------------------------------
-    { kind: "post", name: "Say hello", line: "One line is enough to start.", email: "adjoa@example.com", phone: "+44 20 7946 0117", ask: "What are you filming, when, and where?", hours: { Mon: "10:00-18:00", Tue: "10:00-18:00", Wed: "10:00-18:00", Thu: "10:00-18:00", Fri: "10:00-16:00" }, address: ["Adjoa Lind", "Unit 4, Tin Lane", "Your town"], map: "https://www.openstreetmap.org", photo: "photos/parlour.jpg",
+    { kind: "desk", name: "Say hello", line: "One line is enough to start.", email: "adjoa@example.com", phone: "+44 20 7946 0117", ask: "What are you filming, when, and where?", hours: { Mon: "10:00-18:00", Tue: "10:00-18:00", Wed: "10:00-18:00", Thu: "10:00-18:00", Fri: "10:00-16:00" }, address: ["Adjoa Lind", "Unit 4, Tin Lane", "Your town"], map: "https://www.openstreetmap.org", photo: "photos/parlour.jpg",
       links: [{ title: "Vimeo", link: "https://example.com", text: ["Every film, full length."] }, { title: "Instagram", link: "https://example.com", text: ["Stills, and what we had for lunch."] }, { title: "LinkedIn", link: "https://example.com" }] },
   ],
   credit: true,

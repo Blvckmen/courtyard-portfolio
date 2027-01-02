@@ -19,7 +19,6 @@ window.PORTFOLIO = {
   job: "Design, pictures and painted signs",           // Painted under the title
   intro: "Turn round. There’s a room behind every door.",
   accent: "#A8432A",                                   // Your colour: lampshades, chairs, rugs and prices
-  firstNumber: 101,                                    // The number on the first door
   time: "auto",                                        // "auto" follows your visitor's clock. Or: "morning", "day", "evening", "night"
   flyIn: true,                                         // The flight over the village when someone first arrives. false starts in the courtyard
   film: true,                                          // Sunbeams, dust, reflections and film colours. false is plainer and quicker, for older phones
@@ -27,9 +26,9 @@ window.PORTFOLIO = {
 
   // ===== 2. YOUR ROOMS ===========================================================================
   //
-  // One block per room, in the order of the doors. Up to 8.
+  // One block per room, in the order of the doors. Five are plenty; up to 8 will open.
   // Move a block to move the room. Delete a block to close it. Change  name  to call it what you like.
-  // To paint the walls, add a line:  colour: "#C9D6CF",
+  // To paint the walls, add a line:  colour: "#C9D6CF",   and to paint the door:  door: "#2F5D3A",
   //
   // Copy this to add something to a room. Only the title is needed, so delete the lines you don't use:
   //
@@ -44,37 +43,14 @@ window.PORTFOLIO = {
 
   rooms: [
 
-    // ----- About you: 1 picture, 3 numbers, then 4 notes on the wall --------------------------------
-    {
-      kind: "hello",
-      name: "About me",
-      line: "Who I am, and how I got here.",
-      items: [
-        {
-          title: "I make things people keep",
-          photos: ["photos/lodge.jpg"],
-          text: [
-            "I’m Ama, an independent designer. I draw the name, take the pictures and, if there’s a wall, paint the sign.",
-            "Most of my clients are small, stubborn and very good at one thing. I help everyone else see it.",
-          ],
-        },
-        { big: "1", title: "pair of hands", text: ["You talk to me, and I do the work. When a job needs more people, I’ll introduce you to them first."] },
-        { big: "3", title: "jobs at a time", text: ["Any more than that and somebody gets my second-best idea."] },
-        { big: "11", title: "years at it", text: ["Six in other people’s studios, five in my own."] },
-        { big: "2015", title: "First job", sub: "Making tea, then making posters.", text: ["A print shop took me on for the summer. I learnt that a deadline is a time of day."] },
-        { big: "2018", title: "First sign", sub: "A bakery, for payment in bread.", text: ["It took four days and I misspelt “patisserie”. The second version is still up."] },
-        { big: "2021", title: "On my own", sub: "One table, one lamp, one client.", text: ["I left the studio with a good reference and a client who followed me. We still work together."] },
-        { big: "Now", title: "Free from March", sub: "For one big job or two small ones.", text: ["Tell me what you’re making. If I’m not right for it, I’ll know someone who is."] },
-      ],
-    },
-
-    // ----- Your projects: 8 frames. Put your best one first, because it hangs opposite the door -------
-    //       A project can have a room of its own, behind its picture. Add  room: { }  as in the first one.
+    // ----- The work: up to 8 pictures, hanging from a tree ---------------------------------------------
+    //       Put your best two first, because they hang nearest the door.
+    //       A project can have a room of its own, behind its picture. Add  room: { }  as in the first one. It's the place to show how you work.
     //       Everything in it is optional: up to 4 pictures, 3 notes, 3 numbers, a before and after, and a quote.
     {
-      kind: "gallery",
+      kind: "tree",
       name: "The work",
-      line: "Eight projects. Start with the big one.",
+      line: "Eight projects, hanging from a tree. Choose one and it turns to face you.",
       items: [
         {
           title: "Loose Leaves",
@@ -190,48 +166,35 @@ window.PORTFOLIO = {
       ],
     },
 
-    // ----- How you work: 4 notes on the wall, then 6 drawers for small or old things ------------------
+    // ----- About you: a radio with up to 8 buttons -----------------------------------------------------
+    //       big  is what's on the button: a year, or somebody's first name. For kind words, use things people really said, and ask them first.
     {
-      kind: "workshop",
-      name: "How I work",
-      line: "Four steps, and some drawers you may open.",
+      kind: "radio",
+      name: "About me",
+      line: "Press a button. Every station is a year, or a friend.",
       items: [
-        { title: "Come and look", sub: "I spend a day where you work.", text: ["I’ll answer your phone, pack your boxes and stand in your queue. It’s the quickest way to find out what’s worth saying."] },
-        { title: "Draw it badly", sub: "Early, on paper, with you in the room.", text: ["A bad drawing gets honest answers. A beautiful one gets polite ones."] },
-        { title: "One idea, not three", sub: "And the reasons for it.", text: ["If you don’t like it, we talk about why, and I come back with another. You won’t be asked to pick from a tray."] },
-        { title: "Hand it over", sub: "With instructions a person can follow.", text: ["Every file, every font, and two pages on how to use them. You shouldn’t need me to change a phone number."] },
-        { title: "Sketchbooks", sub: "2015 to now", photos: ["photos/pen.jpg"], text: ["Thirty-one of them. The good ideas are on the pages with coffee."] },
-        { title: "Test prints", sub: "All years", photos: ["photos/shelf.jpg"], text: ["The ones with the wrong blue. Some of them are better."] },
-        { title: "Rejected", sub: "With love", text: ["Nine names for a dog hotel. They went with the tenth."] },
-        { title: "Business cards", sub: "Every version", text: ["I print a few whenever there’s a gap at the end of a sheet. No two people have the same one."] },
-        { title: "Typefaces, unfinished", sub: "Three", text: ["One of them has no letter Q. I’m waiting to be asked."] },
-        { title: "Lost keys", sub: "Unsolved", text: ["If one of these is yours, say so in the letter."] },
+        {
+          big: "2015", title: "First job", sub: "Making tea, then making posters.", photos: ["photos/lodge.jpg"],
+          text: [
+            "I’m Ama, an independent designer. I draw the name, take the pictures and, if there’s a wall, paint the sign.",
+            "It started in a print shop that took me on for the summer. I learnt that a deadline is a time of day.",
+          ],
+        },
+        { big: "2018", title: "First sign", sub: "A bakery, for payment in bread.", text: ["It took four days and I misspelt “patisserie”. The second version is still up."] },
+        { big: "2021", title: "On my own", sub: "One table, one lamp, one client.", text: ["I left the studio with a good reference and a client who followed me. We still work together."] },
+        { big: "Now", title: "Free from March", sub: "For one big job or two small ones.", text: ["Three jobs at a time. Any more than that and somebody gets my second-best idea.", "Tell me what you’re making. If I’m not right for it, I’ll know someone who is."] },
+        { big: "Femi", title: "“She read four of our books before she drew anything.”", sub: "Femi Drake, Loose Leaves", text: ["“Nobody has ever done that.”"] },
+        { big: "Rosa", title: "“I asked for something elegant.”", sub: "Rosa Lind, perfume maker", text: ["“She asked what my workshop smelt like. Now I have both.”"] },
+        { big: "Hal", title: "“People photograph the menu.”", sub: "Hal Okoro, Slow Sunday", text: ["“It’s one sheet of paper.”"] },
+        { big: "Theo", title: "“She turned up in boots.”", sub: "Theo Marsh, chair workshop", text: ["“And stayed for the glue-up.”"] },
       ],
     },
 
-    // ----- What you sell: 9 things on shelves. Visitors put them on a list, which becomes a letter to you
+    // ----- Films or slides: as many as you like. For a film, add  video: "films/film.mp4" --------------
     {
-      kind: "shop",
-      name: "Hire me",
-      line: "What I do, with the price on the shelf.",
-      items: [
-        { title: "Name and mark", price: "£1,800", text: ["A name you can say on the phone and a mark you can draw with a stick. Four weeks."] },
-        { title: "The whole look", price: "from £4,500", text: ["Name, mark, colours, type, and the first five things you need them on."] },
-        { title: "A day of pictures", price: "£700", photos: ["photos/beans.jpg"], text: ["Your place, your people, your work, in the light that’s already there. Around forty finished photographs."] },
-        { title: "A painted sign", price: "from £600", text: ["By hand, on your wall or on a board. Includes the ladder."] },
-        { title: "One good page", price: "£1,200", text: ["A single page that says what you do, what it costs and how to reach you."] },
-        { title: "An hour of opinions", price: "£90", text: ["Show me what you have. I’ll tell you what to keep, what to change and what to leave alone."] },
-        { title: "Print: Legs", price: "£35", photos: ["photos/frames.jpg"], text: ["A2, signed on the back, sent in a tube."] },
-        { title: "Print: Apricots", price: "£35", photos: ["photos/apricots.jpg"], text: ["A2. People hang it in kitchens and then buy apricots."] },
-        { title: "Square notebook", price: "£9", text: ["Paper you can draw badly on."] },
-      ],
-    },
-
-    // ----- Films or slides: as many as you like. For a film, add  video: "videos/film.mp4" ------------
-    {
-      kind: "cinema",
-      name: "Showreel",
-      line: "Sit anywhere. The lights go down by themselves.",
+      kind: "water",
+      name: "Films",
+      line: "Mind the water. Every film plays twice, once at your feet.",
       items: [
         { title: "Waiting for ten o’clock", sub: "Behind Slow Sunday", photos: ["photos/pudding.jpg"], text: ["The good light lasts eleven minutes. This is what the other forty-nine look like."], more: [["Length", "2 minutes"]] },
         { title: "A sign goes up", sub: "Four days in one minute", photos: ["photos/parlour.jpg"], text: ["Chalk, snap line, first coat, rain, second coat."], more: [["Length", "1 minute"]] },
@@ -240,47 +203,27 @@ window.PORTFOLIO = {
       ],
     },
 
-    // ----- Writing: 12 books ----------------------------------------------------------------------------
+    // ----- What you sell: up to 6 painted plates -------------------------------------------------------
+    //       Visitors take them off the wall, and the list becomes a letter to you.
     {
-      kind: "library",
-      name: "Journal",
-      line: "Short things I’ve written down. Take one off the shelf.",
+      kind: "plates",
+      name: "Hire me",
+      line: "Six things I do, and what they cost. Take one down.",
       items: [
-        { title: "How to write a sign", sub: "On fewer words", photos: ["photos/pen.jpg"], text: ["Write it. Halve it. Stand where the reader will stand. Halve it again."] },
-        { title: "What a logo can’t do", sub: "On expectations", text: ["It can’t make the coffee better. It can make someone walk in once.", "After that it’s up to the coffee."] },
-        { title: "The brief behind the brief", sub: "On listening", text: ["People ask for a new website when they mean “nobody rings”. They ask for a logo when they mean “I’m embarrassed by my van”.", "Fix the van."] },
-        { title: "Why I show one idea", sub: "On choosing", text: ["Three ideas look generous. They usually mean I haven’t decided yet, and I’m asking you to do it for me."] },
-        { title: "How I set my prices", sub: "With real sums", text: ["Days, times what a day costs me to live, plus one day for the thing nobody mentioned.", "There’s always a thing nobody mentioned."] },
-        { title: "Questions to ask a designer", sub: "Including me", text: ["What have you made that’s still in use? Who owns the files? What happens if I hate it? What did the last job cost in the end?"] },
-        { title: "In praise of the wrong blue", sub: "On accidents", text: ["The printer had run out of the right one. The client saw it before I could apologise, and that’s been their blue for six years."] },
-        { title: "The last ten per cent", sub: "On finishing", text: ["The first ninety takes a month and gets the praise. The last ten takes another month, and it’s the part people touch."] },
-        { title: "Things I say no to", sub: "A short list", text: ["Work I’d be embarrassed to show you. Deadlines that need somebody to miss a bedtime. Anything that only works if people don’t read the small print."] },
-        { title: "Old paint", sub: "On walls with history", text: ["Before you paint a sign, wash the wall. Twice now I’ve found a better one underneath."] },
-      ],
-    },
-
-    // ----- People: 8 places at the table. The last item with a photo hangs on the wall -----------------
-    //       For kind words, use things people really said, and ask them first. It works for a team too.
-    {
-      kind: "table",
-      name: "Kind words",
-      line: "The people I work with. Find a name card.",
-      items: [
-        { title: "Femi Drake", sub: "Loose Leaves", text: ["“She read four of our books before she drew anything. Nobody has ever done that.”"] },
-        { title: "Rosa Lind", sub: "Perfume maker", text: ["“I asked for something elegant. She asked what my workshop smelt like. Now I have both.”"] },
-        { title: "Hal Okoro", sub: "Slow Sunday", text: ["“People photograph the menu. It’s one sheet of paper.”"] },
-        { title: "Mina Castell", sub: "College estates team", text: ["“Late students used to blame the building. They’ve had to find new excuses.”"] },
-        { title: "Theo Marsh", sub: "Chair workshop", text: ["“She turned up in boots and stayed for the glue-up.”"] },
-        { title: "Your name", sub: "This seat’s free", text: ["The next one is yours. The letterbox is in the last room."] },
-        { title: "Friday lunch", photos: ["photos/apricots.jpg"], text: ["If we’re working together, you’re invited. Somebody always brings fruit."] },
+        { title: "Name and mark", price: "£1,800", text: ["A name you can say on the phone and a mark you can draw with a stick. Four weeks."] },
+        { title: "The whole look", price: "from £4,500", text: ["Name, mark, colours, type, and the first five things you need them on."] },
+        { title: "A day of pictures", price: "£700", photos: ["photos/beans.jpg"], text: ["Your place, your people, your work, in the light that’s already there. Around forty finished photographs."] },
+        { title: "A painted sign", price: "from £600", text: ["By hand, on your wall or on a board. Includes the ladder."] },
+        { title: "One good page", price: "£1,200", text: ["A single page that says what you do, what it costs and how to reach you."] },
+        { title: "An hour of opinions", price: "£90", text: ["Show me what you have. I’ll tell you what to keep, what to change and what to leave alone."] },
       ],
     },
 
     // ----- Contact: this room is different. Fill in what you want people to see, and delete the rest ---
     {
-      kind: "post",
+      kind: "desk",
       name: "Say hello",
-      line: "Write, ring or knock.",
+      line: "Write me a letter. It knows the way out.",
       email: "hello@example.com",
       phone: "+44 20 7946 0101",
       hours: {                                         // 24-hour times. Leave out the days you're closed
@@ -300,6 +243,10 @@ window.PORTFOLIO = {
       ],
     },
 
+    // ----- More rooms, if you want them ---------------------------------------------------------------
+    //       Smaller, square rooms you can add or swap in:  hello  (a front desk),  gallery,  workshop  (notes and drawers),  shop,
+    //       cinema,  library  (a journal),  table  (people)  and  post.  See them all in examples/eight.js
+
   ],
 
   // ===== 3. LAST THINGS ==========================================================================
@@ -307,6 +254,7 @@ window.PORTFOLIO = {
   // The "See it as" menu on the first wall. When your own words are in, delete from here to  },  and the examples folder.
   examples: {
     mine: "A designer",
+    eight: "A designer, in eight small rooms",
     photographer: "A photographer",
     filmmaker: "A filmmaker",
     developer: "A developer",

@@ -5,21 +5,20 @@ window.PORTFOLIO = {
   job: "What you do",
   intro: "Turn round. There’s a room behind every door.",
   accent: "#A8432A",
-  firstNumber: 1,
 
   rooms: [
     {
-      kind: "hello",
+      kind: "radio",
       name: "About me",
       line: "Who I am.",
       items: [
-        { title: "One sentence about you", text: ["A little more about you."] },
-        { big: "10", title: "years at it" },
-        { big: "2026", title: "Something that happened", sub: "In a few words." },
+        { big: "2020", title: "Where it started", sub: "In a few words.", text: ["A little more about you."] },
+        { big: "Now", title: "What you’re doing", sub: "In a few words." },
+        { big: "Friend", title: "“Something they really said.”", sub: "Their name, and who they are" },
       ],
     },
     {
-      kind: "gallery",
+      kind: "tree",
       name: "The work",
       line: "Things I’ve made.",
       items: [
@@ -29,7 +28,7 @@ window.PORTFOLIO = {
       ],
     },
     {
-      kind: "shop",
+      kind: "plates",
       name: "Hire me",
       line: "What I do, and what it costs.",
       items: [
@@ -38,7 +37,7 @@ window.PORTFOLIO = {
       ],
     },
     {
-      kind: "post",
+      kind: "desk",
       name: "Say hello",
       line: "I’d love to hear from you.",
       email: "you@example.com",
